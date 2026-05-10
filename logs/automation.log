@@ -1,0 +1,314 @@
+15:58:09.268 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\DELL\AppData\Local\Temp\testng-eclipse-52186982\testng-customsuite.xml"
+15:58:09.438 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+15:58:09.441 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+15:58:09.442 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:58:09.442 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:58:09.442 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:58:09.442 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:58:09.443 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:58:09.443 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:58:09.449 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 3 ms.
+15:58:09.455 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 6 ms.
+15:58:09.456 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:58:09.456 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:58:09.457 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:58:09.457 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:58:09.457 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:58:09.457 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:58:09.459 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:58:09.459 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:58:09.460 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:58:09.460 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:58:09.462 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:58:09.462 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:58:09.462 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:58:09.462 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:58:09.462 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:58:09.463 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+15:58:09.463 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:58:09.464 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:58:09.464 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+15:58:09.464 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+15:58:09.472 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\AppData\Local\Temp\testng-eclipse-52186982\testng-customsuite.xml
+
+15:58:09.487 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 3 ms.
+15:58:12.332 [main] INFO  testCases.TC001_AccountRegistrationTest - ******Starting TC001_AccountRegistrationTest******** 
+15:58:12.497 [main] INFO  testCases.TC001_AccountRegistrationTest - ====Clicked on My Account Link====
+15:58:12.991 [main] INFO  testCases.TC001_AccountRegistrationTest - ====Clicked on Register link====
+15:58:12.994 [main] INFO  testCases.TC001_AccountRegistrationTest - ====Providing user details====
+15:58:14.671 [main] INFO  testCases.TC001_AccountRegistrationTest - ====Validating Expected message====
+15:58:14.711 [main] ERROR testCases.TC001_AccountRegistrationTest - =====Test Failed====
+15:58:14.711 [main] DEBUG testCases.TC001_AccountRegistrationTest - ====Debug logs===
+15:58:15.032 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@2227a6c1: 46 ms
+15:58:15.044 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@7551da2a: 11 ms
+15:58:15.053 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@10876a6: 9 ms
+15:58:15.057 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@3b6c624: 4 ms
+15:58:15.065 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@14fc5d40: 8 ms
+15:58:15.066 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@51e0301d: 0 ms
+16:19:21.353 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\WorkProfessionalsPranali\tempworkspace\HybridFramework\parallel.xml"
+16:19:21.607 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\WorkProfessionalsPranali\tempworkspace\HybridFramework\parallel.xml
+
+16:19:27.233 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - ******Starting TC001_AccountRegistrationTest******** 
+16:19:27.419 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - ====Clicked on My Account Link====
+16:19:27.938 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - ====Clicked on Register link====
+16:19:27.943 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - ====Providing user details====
+16:19:27.993 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - ******Starting TC001_AccountRegistrationTest******** 
+16:19:28.282 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - ====Clicked on My Account Link====
+16:19:29.010 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - ====Clicked on Register link====
+16:19:29.010 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - ====Providing user details====
+16:19:30.541 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - ====Validating Expected message====
+16:19:30.622 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - *******Finished TC001_AccountRegistrationTest******** 
+16:19:30.937 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - ====Validating Expected message====
+16:19:30.996 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - *******Finished TC001_AccountRegistrationTest******** 
+16:19:55.953 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - ******Starting TC001_AccountRegistrationTest******** 
+16:19:56.072 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - ====Clicked on My Account Link====
+16:19:56.470 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - ====Clicked on Register link====
+16:19:56.472 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - ====Providing user details====
+16:19:57.802 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - ====Validating Expected message====
+16:19:57.818 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - *******Finished TC001_AccountRegistrationTest******** 
+18:01:41.663 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\WorkProfessionalsPranali\tempworkspace\HybridFramework\master.xml"
+18:01:41.830 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\WorkProfessionalsPranali\tempworkspace\HybridFramework\master.xml
+
+18:04:42.223 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\WorkProfessionalsPranali\tempworkspace\HybridFramework\master.xml"
+18:04:42.373 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\WorkProfessionalsPranali\tempworkspace\HybridFramework\master.xml
+
+18:04:44.553 [main] INFO  testCases.TC001_AccountRegistrationTest - ******Starting TC001_AccountRegistrationTest******** 
+18:04:44.653 [main] INFO  testCases.TC001_AccountRegistrationTest - ====Clicked on My Account Link====
+18:04:45.030 [main] INFO  testCases.TC001_AccountRegistrationTest - ====Clicked on Register link====
+18:04:45.030 [main] INFO  testCases.TC001_AccountRegistrationTest - ====Providing user details====
+18:04:46.281 [main] INFO  testCases.TC001_AccountRegistrationTest - ====Validating Expected message====
+18:04:46.304 [main] INFO  testCases.TC001_AccountRegistrationTest - *******Finished TC001_AccountRegistrationTest******** 
+00:46:56.569 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\DELL\AppData\Local\Temp\testng-eclipse-558372385\testng-customsuite.xml"
+00:46:56.728 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+00:46:56.730 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+00:46:56.731 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+00:46:56.731 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+00:46:56.731 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+00:46:56.731 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+00:46:56.732 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+00:46:56.732 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+00:46:56.736 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 3 ms.
+00:46:56.742 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 5 ms.
+00:46:56.743 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+00:46:56.743 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+00:46:56.744 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+00:46:56.744 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+00:46:56.744 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+00:46:56.744 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+00:46:56.746 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+00:46:56.746 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+00:46:56.746 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+00:46:56.746 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+00:46:56.747 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+00:46:56.747 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+00:46:56.747 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+00:46:56.748 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+00:46:56.748 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+00:46:56.748 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+00:46:56.749 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+00:46:56.749 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+00:46:56.749 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+00:46:56.749 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+00:46:56.755 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\DELL\AppData\Local\Temp\testng-eclipse-558372385\testng-customsuite.xml
+
+00:46:56.767 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 3 ms.
+00:46:56.902 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@11981797: 45 ms
+00:46:56.920 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@13cf7d52: 18 ms
+00:46:56.931 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@320de594: 11 ms
+00:46:56.937 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@4b20ca2b: 5 ms
+00:46:56.942 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@72758afa: 5 ms
+00:46:56.942 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@fb9c7aa: 0 ms
+00:47:10.855 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\WorkProfessionalsPranali\tempworkspace\HybridFramework\master.xml"
+00:47:11.008 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\WorkProfessionalsPranali\tempworkspace\HybridFramework\master.xml
+
+00:47:14.242 [main] INFO  testCases.TC001_AccountRegistrationTest - ******Starting TC001_AccountRegistrationTest******** 
+00:47:14.372 [main] INFO  testCases.TC001_AccountRegistrationTest - ====Clicked on My Account Link====
+00:47:14.927 [main] INFO  testCases.TC001_AccountRegistrationTest - ====Clicked on Register link====
+00:47:14.931 [main] INFO  testCases.TC001_AccountRegistrationTest - ====Providing user details====
+00:47:15.813 [main] INFO  testCases.TC001_AccountRegistrationTest - ====Validating Expected message====
+00:47:16.628 [main] INFO  testCases.TC001_AccountRegistrationTest - *******Finished TC001_AccountRegistrationTest******** 
+21:05:31.732 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\WorkProfessionalsPranali\tempworkspace\HybridFramework\master.xml"
+21:05:31.926 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\WorkProfessionalsPranali\tempworkspace\HybridFramework\master.xml
+
+21:05:36.112 [main] INFO  testCases.TC001_AccountRegistrationTest - ******Starting TC001_AccountRegistrationTest******** 
+21:05:36.253 [main] INFO  testCases.TC001_AccountRegistrationTest - ====Clicked on My Account Link====
+21:05:36.613 [main] INFO  testCases.TC001_AccountRegistrationTest - ====Clicked on Register link====
+21:05:36.615 [main] INFO  testCases.TC001_AccountRegistrationTest - ====Providing user details====
+21:05:38.418 [main] INFO  testCases.TC001_AccountRegistrationTest - ====Validating Expected message====
+21:05:38.457 [main] INFO  testCases.TC001_AccountRegistrationTest - *******Finished TC001_AccountRegistrationTest******** 
+21:22:31.977 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\WorkProfessionalsPranali\tempworkspace\HybridFramework\master.xml"
+21:22:32.136 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\WorkProfessionalsPranali\tempworkspace\HybridFramework\master.xml
+
+21:25:47.738 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\WorkProfessionalsPranali\tempworkspace\HybridFramework\master.xml"
+21:25:47.902 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\WorkProfessionalsPranali\tempworkspace\HybridFramework\master.xml
+
+21:25:51.800 [main] INFO  testCases.TC001_AccountRegistrationTest - ******Starting TC001_AccountRegistrationTest******** 
+21:25:51.957 [main] INFO  testCases.TC001_AccountRegistrationTest - ====Clicked on My Account Link====
+21:25:52.353 [main] INFO  testCases.TC001_AccountRegistrationTest - ====Clicked on Register link====
+21:25:52.355 [main] INFO  testCases.TC001_AccountRegistrationTest - ====Providing user details====
+21:25:54.648 [main] INFO  testCases.TC001_AccountRegistrationTest - ====Validating Expected message====
+21:25:54.712 [main] INFO  testCases.TC001_AccountRegistrationTest - *******Finished TC001_AccountRegistrationTest******** 
+21:26:38.449 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\WorkProfessionalsPranali\tempworkspace\HybridFramework\master.xml"
+21:26:38.613 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\WorkProfessionalsPranali\tempworkspace\HybridFramework\master.xml
+
+21:28:21.705 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\WorkProfessionalsPranali\tempworkspace\HybridFramework\master.xml"
+21:28:21.864 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\WorkProfessionalsPranali\tempworkspace\HybridFramework\master.xml
+
+21:28:24.259 [main] INFO  testCases.TC002_Verify_Login - *******Started TC002_Verify_Login *********
+21:28:26.159 [main] INFO  testCases.TC002_Verify_Login - *******Fineshed TC002_Verify_Login *********
+22:21:46.818 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\WorkProfessionalsPranali\tempworkspace\HybridFramework\master.xml"
+22:21:46.991 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\WorkProfessionalsPranali\tempworkspace\HybridFramework\master.xml
+
+22:21:59.988 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+22:21:59.992 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+22:21:59.996 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+22:22:00.662 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+22:22:00.869 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+22:22:00.869 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+22:22:00.869 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+22:22:00.903 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+22:22:00.930 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+22:22:00.930 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+22:22:00.930 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+22:22:00.957 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+22:22:00.989 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+22:22:00.989 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+22:22:00.989 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+22:22:01.010 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+22:22:01.042 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+22:22:01.044 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+22:22:01.047 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+22:22:01.067 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+22:22:01.095 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+22:22:01.098 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+22:22:01.100 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+22:22:01.119 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+22:22:01.133 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+22:22:01.133 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+22:22:01.133 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+22:22:01.147 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+22:22:01.163 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+22:22:01.163 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+22:22:01.166 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+22:22:01.167 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+22:22:01.185 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+22:22:01.186 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+22:22:01.187 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+22:22:01.194 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+22:22:01.201 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+22:22:01.207 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+22:22:01.208 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+22:22:01.219 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+22:22:01.232 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+22:22:01.236 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+22:22:01.236 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+22:22:01.242 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+22:22:01.268 [main] INFO  testCases.TC003_LoginDDT - *********Starting TC003_LoginDDT*******************
+22:22:03.749 [main] INFO  testCases.TC003_LoginDDT - *********Finished TC003_LoginDDT*******************
+22:22:03.751 [main] INFO  testCases.TC003_LoginDDT - *********Starting TC003_LoginDDT*******************
+22:22:05.050 [main] INFO  testCases.TC003_LoginDDT - *********Finished TC003_LoginDDT*******************
+22:22:05.053 [main] INFO  testCases.TC003_LoginDDT - *********Starting TC003_LoginDDT*******************
+22:22:06.139 [main] INFO  testCases.TC003_LoginDDT - *********Finished TC003_LoginDDT*******************
+22:27:11.508 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\WorkProfessionalsPranali\tempworkspace\HybridFramework\master.xml"
+22:27:11.676 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\WorkProfessionalsPranali\tempworkspace\HybridFramework\master.xml
+
+22:27:14.418 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+22:27:14.421 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+22:27:14.421 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+22:27:14.975 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+22:27:15.126 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+22:27:15.126 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+22:27:15.126 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+22:27:15.136 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+22:27:15.148 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+22:27:15.148 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+22:27:15.148 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+22:27:15.162 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+22:27:15.178 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+22:27:15.178 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+22:27:15.178 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+22:27:15.194 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+22:27:15.194 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+22:27:15.210 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+22:27:15.210 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+22:27:15.216 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+22:27:15.225 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+22:27:15.225 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+22:27:15.225 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+22:27:15.225 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+22:27:15.241 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+22:27:15.241 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+22:27:15.241 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+22:27:15.257 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+22:27:15.257 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+22:27:15.273 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+22:27:15.273 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+22:27:15.273 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+22:27:15.289 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+22:27:15.289 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+22:27:15.289 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+22:27:15.289 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+22:27:15.307 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+22:27:15.307 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+22:27:15.307 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+22:27:15.307 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+22:27:15.321 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+22:27:15.321 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+22:27:15.321 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+22:27:15.321 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+22:27:15.337 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+22:27:15.337 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+22:27:15.337 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+22:27:15.337 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+22:27:15.352 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+22:27:15.352 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+22:27:15.352 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+22:27:15.370 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+22:27:15.384 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+22:27:15.384 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+22:27:15.384 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+22:27:15.384 [main] DEBUG org.apache.poi.ooxml.POIXMLFactory - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+22:27:15.431 [main] INFO  testCases.TC003_LoginDDT - *********Starting TC003_LoginDDT*******************
+22:27:17.416 [main] INFO  testCases.TC003_LoginDDT - *********Finished TC003_LoginDDT*******************
+22:27:17.417 [main] INFO  testCases.TC003_LoginDDT - *********Starting TC003_LoginDDT*******************
+22:27:17.873 [main] INFO  testCases.TC003_LoginDDT - *********Finished TC003_LoginDDT*******************
+22:27:17.875 [main] INFO  testCases.TC003_LoginDDT - *********Starting TC003_LoginDDT*******************
+22:27:19.032 [main] INFO  testCases.TC003_LoginDDT - *********Finished TC003_LoginDDT*******************
+22:27:19.032 [main] INFO  testCases.TC003_LoginDDT - *********Starting TC003_LoginDDT*******************
+21:31:51.586 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\WorkProfessionalsPranali\tempworkspace\HybridFramework\grouping.xml"
+21:31:51.754 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\WorkProfessionalsPranali\tempworkspace\HybridFramework\grouping.xml
+
+21:32:19.363 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\WorkProfessionalsPranali\tempworkspace\HybridFramework\grouping.xml"
+21:32:19.569 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\WorkProfessionalsPranali\tempworkspace\HybridFramework\grouping.xml
+
+21:32:24.213 [main] INFO  testCases.TC002_Verify_Login - *******Started TC002_Verify_Login *********
+21:32:26.280 [main] INFO  testCases.TC002_Verify_Login - *******Fineshed TC002_Verify_Login *********
+00:37:21.444 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\WorkProfessionalsPranali\tempworkspace\HybridFramework\grouping.xml"
+00:37:44.496 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\WorkProfessionalsPranali\tempworkspace\HybridFramework\grouping.xml"
+00:42:48.086 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\WorkProfessionalsPranali\tempworkspace\HybridFramework\grouping.xml"
+18:50:10.829 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\WorkProfessionalsPranali\tempworkspace\HybridFramework\grouping.xml"
+18:50:11.036 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\WorkProfessionalsPranali\tempworkspace\HybridFramework\grouping.xml
+
+18:50:15.735 [main] INFO  testCases.TC002_Verify_Login - *******Started TC002_Verify_Login *********
+18:50:18.535 [main] INFO  testCases.TC002_Verify_Login - *******Fineshed TC002_Verify_Login *********
+18:52:45.747 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\WorkProfessionalsPranali\tempworkspace\HybridFramework\grouping.xml"
+18:52:45.916 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\WorkProfessionalsPranali\tempworkspace\HybridFramework\grouping.xml
+
+18:52:48.685 [main] INFO  testCases.TC002_Verify_Login - *******Started TC002_Verify_Login *********
